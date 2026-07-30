@@ -1,0 +1,126 @@
+body {
+    background: #3A1F5C;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 20px 40px;
+    flex-wrap: wrap;   
+}
+
+.logo img {
+    height: 150px;
+    width: 150px;
+    max-width: 100%;s
+}
+
+
+.nav-left,
+.nav-right {
+    display: flex;
+    gap: 100px;
+    font-size: 23px;
+}
+
+.nav-left a,
+.nav-right a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+.witches {
+    text-align: center;
+}
+
+.witches h2 {
+    color: white;
+    border-radius: 2px;
+    font-size: 2.5rem;
+}
+.wictext p {
+    text-align: center;
+    color: #F5C542;
+    margin: 10px 20px;
+    font-size: 1.1rem;
+}
+.Wic-pics {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;          
+    margin: 40px 0;
+    flex-wrap: wrap;   
+}
+
+.Wic-pics img {
+    width: 200px;
+    max-width: 90%;
+}
+@media (max-width: 768px) {
+
+    .nav-left,
+    .nav-right {
+        gap: 40px;
+        font-size: 18px;
+    }
+
+    .logo img {
+        height: 120px;
+        width: 120px;
+    }
+
+    .witches h2 {
+        font-size: 2rem;
+    }
+}
+
+
+
+
+@media (max-width: 480px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-left,
+    .nav-right {
+        flex-direction: column;
+        gap: 15px;
+        font-size: 16px;
+        align-items: center;
+    }
+
+    .logo img {
+        height: 100px;
+        width: 100px;
+    }
+
+    .wictext p {
+        font-size: 1rem;
+    }
+
+    .Wic-pics img {
+        width: 160px;
+    }
+}
+@media screen and (max-width: 850px) {
+
+    .nav-left,
+    .nav-right {
+        font-size: 18px;   
+    }
+
+    .witches h2 {
+        font-size: 2rem;
+    }
+
+    .wictext p {
+        font-size: 1rem;
+    }
+}
